@@ -1,4 +1,4 @@
-#!/home/user/Desktop/e_commerce_api/env/bin/python3
+#!/home/user/Desktop/e_commerce/e_commerce_api/env/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys

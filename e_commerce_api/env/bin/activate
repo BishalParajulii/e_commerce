@@ -38,7 +38,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV=/home/user/Desktop/e_commerce_api/env
+VIRTUAL_ENV=/home/user/Desktop/e_commerce/e_commerce_api/env
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

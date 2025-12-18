@@ -35,8 +35,8 @@ class Product(Model):
     business_field = fields.ForeignKeyField("models.Business" , related_name="products")
     
 
-user_pydantic = pydantic_model_creator(User, name="User", exclude=("is_varified"))
-user_pydanticIn = pydantic_model_creator(User, name="UserIn" , exclude_readonly=True)
+user_pydantic = pydantic_model_creator(User, name="User", exclude=("is_varified" , "is_varified" , "join_date"))
+user_pydanticIn = pydantic_model_creator(User,name="UserIn", exclude_readonly=True ,exclude=("id", "is_varified", "join_date"))
 user_pydanticOut = pydantic_model_creator(User, name="UserOut" , exclude=("password" ))
 
 business_pydantic = pydantic_model_creator(Business, name="Business")
