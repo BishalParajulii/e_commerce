@@ -31,7 +31,7 @@ async def send_email(email: EmailSchema, instance: User):
         "username" : instance.username,
         
     }
-    token = jwt.encode(token_data, cred_config["secret"])
+    token = jwt.encode(token_data, cred_config["secret"] , algorithm='HS256')
     
     template = f"""
     
