@@ -84,6 +84,7 @@ async def generate_token(
 @app.get("/user/me")
 async def user_me(user: User = Depends(get_current_user)):
     business = await Business.get(owner=user)
+    logo = business.logo
 
     return {
         "status": "ok",
